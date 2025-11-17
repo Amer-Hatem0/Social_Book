@@ -1,0 +1,9 @@
+.navbar{
+    background-color: #1876f2 !important;
+}
+.sidebar{
+    background-color: #f9f9f9 !important;
+    position: absolute;
+    left: 0;
+}
+
